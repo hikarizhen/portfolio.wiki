@@ -77,3 +77,6 @@ Wrote `C:\project\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.p
           return $result;
 
     }
+
+参照URL：
+https://www.ritolab.com/entry/94
