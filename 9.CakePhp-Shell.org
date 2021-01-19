@@ -42,11 +42,38 @@ Wrote `C:\project\portfolio\tests\TestCase\Shell\DatabaseCleanShellTest.php`
 
 Creating file C:\project\portfolio\src\Shell\Task\DatabaseCleanMngTask.php
 
-Wrote `C:\project\portfolio\portfolio\src\Shell\Task\DatabaseCleanMngTask.php`
+Wrote `C:\project\portfolio\src\Shell\Task\DatabaseCleanMngTask.php`
 
 Baking test case for App\Shell\Task\DatabaseCleanMngTask ...
 
 Creating file C:\project\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.php
 
-Wrote `C:\project\portfolio\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.php`
+Wrote `C:\project\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.php`
 
+* タスク処理実装
+
+上記で生成した　src\Shell\Task\DatabaseCleanMngTask.php にて、
+
+
+    public function main()
+
+    {
+
+        $this->doSomething();
+
+    }
+
+
+    private function doSomething()
+
+    {
+
+        $date = date('Ymd-His');
+
+        $command = sprintf('mysqldump -u %s -p%s %s > %sbackup.sql', env('DB_USERNAME'), env('DB_PASSWORD'), env('DB_SCHEMA'), STORAGE, $date);
+
+        exec($command, $output, $result);
+
+        return $result;
+
+    }
