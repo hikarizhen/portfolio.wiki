@@ -59,7 +59,7 @@ Wrote `C:\project\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.p
 
     {
 
-        $this->doSomething();
+          $this->doSomething();
 
     }
 
@@ -68,12 +68,12 @@ Wrote `C:\project\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.p
 
     {
 
-        $date = date('Ymd-His');
+          $date = date('Ymd-His');
 
-        $command = sprintf('mysqldump -u %s -p%s %s > %sbackup.sql', env('DB_USERNAME'), env('DB_PASSWORD'), env('DB_SCHEMA'), STORAGE, $date);
+          $command = sprintf('mysqldump -u %s -p%s %s > %sbackup.sql', env('DB_USERNAME'), env('DB_PASSWORD'), env('DB_SCHEMA'), STORAGE, $date);
 
-        exec($command, $output, $result);
+          exec($command, $output, $result);
 
-        return $result;
+          return $result;
 
     }
