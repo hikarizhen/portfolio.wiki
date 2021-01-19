@@ -1,0 +1,52 @@
+* 目的
+
+Webアプリケーションを開発において、裏で走らせる定時処理を構築してみる。
+
+大雑把に言うと：
+
+シェル作成　→　タスク作成　→　タスク実装　→　シェル実装　→　定期起動
+
+という順です。
+
+
+* 開発環境
+
+開発環境は以下の通りです。
+
+Microsoft Windows 10 Enterprise
+
+cakePhp3.6
+
+PHP 7.4.10
+
+* シェル作成
+
+シエルクラスは　=bake= コマンドで生成します。
+
+=portfolio\bin>cake bake shell DatabaseClean=
+
+Creating file C:\project\portfolio\src\Shell\DatabaseCleanShell.php
+
+Wrote `C:\project\portfolio\src\Shell\DatabaseCleanShell.php`
+
+Baking test case for App\Shell\DatabaseCleanShell ...
+
+Creating file C:\project\portfolio\tests\TestCase\Shell\DatabaseCleanShellTest.php
+
+Wrote `C:\project\portfolio\tests\TestCase\Shell\DatabaseCleanShellTest.php`
+
+
+* タスク作成
+
+=c:\project\portfolio\bin>cake bake task DatabaseCleanMng=
+
+Creating file C:\project\portfolio\src\Shell\Task\DatabaseCleanMngTask.php
+
+Wrote `C:\project\portfolio\portfolio\src\Shell\Task\DatabaseCleanMngTask.php`
+
+Baking test case for App\Shell\Task\DatabaseCleanMngTask ...
+
+Creating file C:\project\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.php
+
+Wrote `C:\project\portfolio\portfolio\tests\TestCase\Shell\Task\DatabaseCleanMngTaskTest.php`
+
